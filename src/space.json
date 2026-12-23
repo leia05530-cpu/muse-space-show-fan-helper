@@ -1,0 +1,8 @@
+{
+  "description": "演出门票转售盯票场地座位日程追星收藏",
+  "entry": "client/dist/index.html",
+  "name": "演出追星助手",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "show-fan-helper"
+}

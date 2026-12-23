@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "演出追星助手",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "演出",
+    "盯票",
+    "追星"
+  ],
+  "summary": "演出倒计时、转售盯票与追星收藏",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
